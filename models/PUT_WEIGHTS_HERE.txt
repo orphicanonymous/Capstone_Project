@@ -1,0 +1,4 @@
+Put your trained weights file here after running the Colab notebook.
+
+File name: deeptrace_weights.pth
+Download from: Google Drive after Colab training completes.
